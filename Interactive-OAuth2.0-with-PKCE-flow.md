@@ -77,7 +77,6 @@ At this point, the site contains:
 ✅ The app now has read access to this site — but only through APIs that support Sites.Selected.
 
 # Step7: test with SPA MSAL
-[path](https://github.com/Kemet-X/SPO-Dev/tree/main/pkce-test)
 	1. Create a folder with structure index.html & app.js 
 	2. The content of the files can be found in PKCE folder
 	3. Open CMD and write **npx serve -l 3000** to run the server
@@ -85,4 +84,6 @@ At this point, the site contains:
 From the folder:
 `Shellnpx serve -l 3000` 
 Then open:
-http://localhost:3000
+http://localhost:3000 and a pop-up with authentication so the test user can login
+
+Code files can be found in this [path](https://github.com/Kemet-X/SPO-Dev/tree/main/pkce-test)
