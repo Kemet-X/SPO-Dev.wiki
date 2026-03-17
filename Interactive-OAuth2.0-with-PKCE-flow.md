@@ -77,7 +77,7 @@ At this point, the site contains:
 ✅ The app now has read access to this site — but only through APIs that support Sites.Selected.
 
 # Step7: test with SPA MSAL
-	1. Create a folder with structure index.html & app.js
+	1. Create a [folder](pkce-test)with structure index.html & app.js 
 	2. The content of the files can be found in PKCE folder
 	3. Open CMD and write **npx serve -l 3000** to run the server
 ✅ Run it
